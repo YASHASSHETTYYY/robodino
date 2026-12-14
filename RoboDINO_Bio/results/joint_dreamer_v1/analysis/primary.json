@@ -1,0 +1,21 @@
+{
+  "budget": 100,
+  "model": "joint_cross_dino",
+  "reference": "dino",
+  "scenario": "pooled",
+  "artifact": "all",
+  "degradation_advantage": -0.27832240991988727,
+  "degradation_advantage_lo": -2.9725410276552626,
+  "degradation_advantage_hi": 2.5045467001086026,
+  "noisy_ba_gain": 0.27312564714425774,
+  "noisy_ba_gain_lo": -2.756988410032629,
+  "noisy_ba_gain_hi": 3.071732580774765,
+  "joint_noisy_ba": 35.064503104075136,
+  "joint_noisy_ba_lo": 32.5205126659603,
+  "joint_noisy_ba_hi": 37.653709714986654,
+  "ref_noisy_ba": 34.791377456930896,
+  "ref_noisy_ba_lo": 32.65455915108715,
+  "ref_noisy_ba_hi": 37.11169950379721,
+  "cmrs_v1_pp": -0.27832240991988727,
+  "both_lower_bounds_positive": false
+}

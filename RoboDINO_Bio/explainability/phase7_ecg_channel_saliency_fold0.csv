@@ -1,0 +1,3 @@
+channel,mean_abs_grad,std_abs_grad
+ECG_ch1,0.002548329,0.0008110046
+ECG_ch2,0.004004319,0.0024248536

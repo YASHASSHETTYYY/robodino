@@ -1,0 +1,46 @@
+{
+  "dreamer_path": "/kaggle/input/datasets/yashasshettyy/dreamer/DREAMER.mat",
+  "format": "mat_v5",
+  "eeg_fs": 128.0,
+  "ecg_fs": 256.0,
+  "electrodes": [
+    "AF3",
+    "F7",
+    "F3",
+    "FC5",
+    "T7",
+    "P7",
+    "O1",
+    "O2",
+    "P8",
+    "T8",
+    "FC6",
+    "F4",
+    "F8",
+    "AF4"
+  ],
+  "n_subjects": 23,
+  "n_trials": 414,
+  "n_trials_nan_eeg": 0,
+  "n_trials_nan_ecg": 0,
+  "n_trials_flat_eeg_channel": 0,
+  "target": "valence",
+  "bins": {
+    "low": [
+      1,
+      2
+    ],
+    "mid": [
+      3
+    ],
+    "high": [
+      4,
+      5
+    ]
+  },
+  "class_counts": {
+    "0": 161,
+    "1": 90,
+    "2": 163
+  }
+}

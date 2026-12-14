@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "files": {
+    "clean.npz": {
+      "sha256": "9eeee69d717cfd54bb498f4f2cb3d58cde17ed092ed003d9e39ddb32c562e293",
+      "bytes": 2164366
+    },
+    "ecg_baseline_wander_0.npy": {
+      "sha256": "b19f4974f3d2d19ff12855647b23a6f277da3558b24feda5516651d9539d1b44",
+      "bytes": 1192448
+    },
+    "ecg_baseline_wander_1.npy": {
+      "sha256": "c49122960e837d38159c15a8151ace1c7e8b175d3fed018d9b874c619706f0dc",
+      "bytes": 1192448
+    },
+    "ecg_baseline_wander_2.npy": {
+      "sha256": "4ed90c4c06a7d031c4933c73a612be0b0a99b64cbf4aeb99e2e71475a407c884",
+      "bytes": 1192448
+    },
+    "ecg_electrode_0.npy": {
+      "sha256": "480e27736128f319c382dc42fca419e50f09430b17d5964fa65594120955e42d",
+      "bytes": 1192448
+    },
+    "ecg_electrode_1.npy": {
+      "sha256": "80502589ce7ba12d178ba209413c43a802cfeea3033e551ec01b52e9b766e966",
+      "bytes": 1192448
+    },
+    "ecg_electrode_2.npy": {
+      "sha256": "362616d023faa6867fc2f526bdeb926f6074cb3b03bb1e28dec56853e690624e",
+      "bytes": 1192448
+    },
+    "ecg_motion_0.npy": {
+      "sha256": "2904a539e4e5b7a89d80a0f5b060ed9333b9a07bbf7a9f574eeb5367ecb1bce9",
+      "bytes": 1192448
+    },
+    "ecg_motion_1.npy": {
+      "sha256": "7c778a7508d69cd5d61aa847e1cf027c967668c9d2599507e2b6c50077bdc144",
+      "bytes": 1192448
+    },
+    "ecg_motion_2.npy": {
+      "sha256": "920691690b7305e57080a02fd093ac1e4c58bd04d85e6d570bdbd231cf70a86a",
+      "bytes": 1192448
+    },
+    "ecg_powerline50_0.npy": {
+      "sha256": "e84028a7f574485b1fe0add29a69d595fa37bddfe95cf10ca53c5dbd7321659b",
+      "bytes": 1192448
+    },
+    "ecg_powerline50_1.npy": {
+      "sha256": "0d1715f0863c25454427a51a19fd71ba689349fbfaaf4ba9519acb1930e72ab1",
+      "bytes": 1192448
+    },
+    "ecg_powerline50_2.npy": {
+      "sha256": "0ee712b4f364db2a5f14ab644687050cdf5bfc50ffdc21d2a340cf3e100ff396",
+      "bytes": 1192448
+    },
+    "ecg_powerline60_0.npy": {
+      "sha256": "e7d768a521f10c533a0e657a714422fa94626761df25fa1e0f365621d513288f",
+      "bytes": 1192448
+    },
+    "ecg_powerline60_1.npy": {
+      "sha256": "cc36d1896180228e98142cca00bf87f95aedf243d9df9ec6c52b11be3844cbc7",
+      "bytes": 1192448
+    },
+    "ecg_powerline60_2.npy": {
+      "sha256": "a4581e504b5c21c30363fff7f2ec88cbd1f91fb25a2b171fd298092f19b10699",
+      "bytes": 1192448
+    },
+    "eeg_baseline_wander_0.npy": {
+      "sha256": "3e0533b6b62c5b7d34603cdaaf94f61035752c27c9be8417a38fe12f31d94a24",
+      "bytes": 7419008
+    },
+    "eeg_baseline_wander_1.npy": {
+      "sha256": "0f93bdb5c06100f906eb737558879858caa4c51b08b73ed820b894d6cdcec46d",
+      "bytes": 7419008
+    },
+    "eeg_baseline_wander_2.npy": {
+      "sha256": "9bca2ad08e907e76974b9d861861dc9560738c874deb054f4f87b97c642cd54e",
+      "bytes": 7419008
+    },
+    "eeg_electrode_0.npy": {
+      "sha256": "6e6dc9723f59421e92d6202261d11c12689cad345e6a681bc3ffeda7aaa14ec8",
+      "bytes": 7419008
+    },
+    "eeg_electrode_1.npy": {
+      "sha256": "0e337754f19a842f577ff897c811021b93ad0bcbb9e401ac8d5a40eb0bc51007",
+      "bytes": 7419008
+    },
+    "eeg_electrode_2.npy": {
+      "sha256": "59d642dbbfac99d9dc30bc0471809cefc47ecda33af57a5ff1292bc477cf3717",
+      "bytes": 7419008
+    },
+    "eeg_motion_0.npy": {
+      "sha256": "44407f800a70318f96ebb577f810dee39a6becd7de61f4d0a4c88bd19b1a1202",
+      "bytes": 7419008
+    },
+    "eeg_motion_1.npy": {
+      "sha256": "a64984ba67dcb5f71fea48a54d5d60e4337e112aaf53b4823ee53756a89cb46b",
+      "bytes": 7419008
+    },
+    "eeg_motion_2.npy": {
+      "sha256": "5aef602b48cf5c26e52412f2a690a4fc874e4374fa53777597dd496527e36937",
+      "bytes": 7419008
+    },
+    "eeg_powerline50_0.npy": {
+      "sha256": "e771dcdf5d65bc2765cf85b44a57dd0821a06918d9565f7b9d8c1ecc90facc4d",
+      "bytes": 7419008
+    },
+    "eeg_powerline50_1.npy": {
+      "sha256": "2b8f69d64e3e4b6425411a0532beac3f6d50f29f6461be7c6e54cdcffe7531c3",
+      "bytes": 7419008
+    },
+    "eeg_powerline50_2.npy": {
+      "sha256": "38526bb746484d9c97d5b5bcf8341683b2edc9136518a6393a1d5af4ea4a3eb6",
+      "bytes": 7419008
+    },
+    "eeg_powerline60_0.npy": {
+      "sha256": "f90ee63a8c071de1f22ba222591f1c9dbe0f42741e3bf7f05b952f2ce8ef4cf2",
+      "bytes": 7419008
+    },
+    "eeg_powerline60_1.npy": {
+      "sha256": "9876434e88a554e3cf37859f1f192497f74148536a562b8ac4da07abe2535642",
+      "bytes": 7419008
+    },
+    "eeg_powerline60_2.npy": {
+      "sha256": "bc63d00b9fd6b8b2eadbf9bd9e5b52122150b6e28b7818062701d6adf14cbf5c",
+      "bytes": 7419008
+    },
+    "identity.json": {
+      "sha256": "51cbdbea833e46d1e8ccd07e1e80c7989d6418c9d2469030b0a4734cabf7c440",
+      "bytes": 854
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[1] Katsigiannis S, Ramzan N. DREAMER. A Database for Emotion Recognition Through EEG and ECG Signals From Wireless Low-cost Off-the-Shelf Devices. IEEE Journal of Biomedical and Health Informatics 22(1), 98–107, 2018. DOI 10.1109/JBHI.2017.2688239.
+https://pubmed.ncbi.nlm.nih.gov/28368836/
+
+[2] Vaswani A et al. Attention Is All You Need. NeurIPS, 2017.
+https://research.google/pubs/attention-is-all-you-need/
+
+[3] Dosovitskiy A et al. An Image Is Worth 16x16 Words. Transformers for Image Recognition at Scale. ICLR, 2021.
+https://arxiv.org/abs/2010.11929
+
+[4] Caron M et al. Emerging Properties in Self-Supervised Vision Transformers. ICCV, 2021.
+https://openaccess.thecvf.com/content/ICCV2021/papers/Caron_Emerging_Properties_in_Self-Supervised_Vision_Transformers_ICCV_2021_paper.pdf
+
+[5] Oquab M et al. DINOv2. Learning Robust Visual Features without Supervision. arXiv 2304.07193, 2023.
+https://arxiv.org/abs/2304.07193
+
+[6] Lawhern VJ et al. EEGNet. A compact convolutional neural network for EEG-based brain–computer interfaces. Journal of Neural Engineering, 2018.
+https://pubmed.ncbi.nlm.nih.gov/29932424/
+
+[7] Jiang W-B, Zhao L-M, Lu B-L. Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI. ICLR, 2024.
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/47393e8594c82ce8fd83adc672cf9872-Abstract-Conference.html
+
+[8] Wang J et al. CBraMod. A Criss-Cross Brain Foundation Model for EEG Decoding. ICLR, 2025.
+https://proceedings.iclr.cc/paper_files/paper/2025/file/bbbd6d915cb90be21c1254a82d45cedd-Paper-Conference.pdf
+
+[9] Zhang D, Yuan Z, Chen J, Chen K, Yang Y. Brant-X. A Unified Physiological Signal Alignment Framework. KDD, 2024.
+https://yangy.org/works/brainnet/KDD24_BrantX.pdf
+
+[10] Baltrušaitis T, Ahuja C, Morency L-P. Multimodal Machine Learning. A Survey and Taxonomy. IEEE TPAMI, 2019.
+https://pubmed.ncbi.nlm.nih.gov/29994351/
+
+[11] Hendrycks D, Dietterich T. Benchmarking Neural Network Robustness to Common Corruptions and Perturbations. ICLR, 2019.
+https://arxiv.org/abs/1903.12261
+
+[12] Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. ICML, 2017.
+https://proceedings.mlr.press/v70/guo17a.html
+
+[13] Brier GW. Verification of Forecasts Expressed in Terms of Probability. Monthly Weather Review, 1950.
+https://viterbi-web.usc.edu/~shaddin/teaching/cs699fa17/docs/Brier50.pdf
+
+[14] Jain S, Wallace BC. Attention is not Explanation. NAACL, 2019.
+https://aclanthology.org/N19-1357/
+
+[15] Piho L. Signal processing and machine learning methods with applications in EEG-based emotion recognition. PhD thesis, University of Warwick, 2019. Section 4.3 and Table 4.12.
+https://wrap.warwick.ac.uk/id/eprint/151076/1/WRAP_Theses_Piho_2019.pdf
+
+[16] EmoDLNet. End-to-End Multi-Scale Spatio-Temporal Deep Learning for EEG-Based Emotion Recognition in Affective Human-Computer Interaction. Cognitive Computation, 2026. DOI 10.1007/s12559-026-10585-8.
+https://link.springer.com/article/10.1007/s12559-026-10585-8
+
+[17] Simeoni O et al. DINOv3. arXiv 2508.10104, first posted 2025.
+https://arxiv.org/abs/2508.10104

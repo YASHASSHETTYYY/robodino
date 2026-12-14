@@ -1,0 +1,6 @@
+model,params_M
+eeg / -,2.687
+eeg_ecg / cross,6.276
+eeg_ecg / concat,5.385
+DINO pretrainer / eeg (student+head),3.245
+DINO pretrainer / eeg_ecg (student+head),6.931

@@ -1,0 +1,20 @@
+{
+  "pretrained": false,
+  "all_backbone_parameters_trainable": true,
+  "backbone_update_l2": 1.3361391193692438,
+  "train_class_counts": [
+    504,
+    616,
+    896
+  ],
+  "class_weights": [
+    1.2601431608200073,
+    1.0310262441635132,
+    0.7088305354118347
+  ],
+  "backbone_lr": 0.001,
+  "head_lr": 0.001,
+  "validation_unit": "trial",
+  "best_validation_macro_f1": 0.32218442932728647,
+  "head_warmup_epochs": 2
+}

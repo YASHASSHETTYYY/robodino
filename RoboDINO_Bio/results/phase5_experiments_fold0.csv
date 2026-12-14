@@ -1,0 +1,6 @@
+exp,modality,init,mod_dropout_p,params_M,best_val_nll,test_acc,ckpt_path
+exp1_eeg_vit_scratch,eeg,scratch,0.0,2.687,1.0802,0.4386,/kaggle/working/RoboDINO_Bio/checkpoints/sup_fold0_exp1_eeg_vit_scratch.pt
+exp2_eeg_dino_teacher,eeg,dino_teacher,0.0,2.687,1.1206,0.3947,/kaggle/working/RoboDINO_Bio/checkpoints/sup_fold0_exp2_eeg_dino_teacher.pt
+exp3_eeg_ecg_vit_scratch,eeg_ecg,scratch,0.0,6.276,1.0429,0.3702,/kaggle/working/RoboDINO_Bio/checkpoints/sup_fold0_exp3_eeg_ecg_vit_scratch.pt
+exp4_eeg_ecg_dino_teach,eeg_ecg,dino_teacher,0.0,6.276,1.0907,0.4246,/kaggle/working/RoboDINO_Bio/checkpoints/sup_fold0_exp4_eeg_ecg_dino_teach.pt
+abl_eeg_ecg_dino_moddrop,eeg_ecg,dino_teacher,0.3,6.276,1.0865,0.3365,/kaggle/working/RoboDINO_Bio/checkpoints/sup_fold0_abl_eeg_ecg_dino_moddrop.pt

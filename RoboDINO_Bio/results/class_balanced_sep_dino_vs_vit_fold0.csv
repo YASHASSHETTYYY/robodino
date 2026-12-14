@@ -1,0 +1,5 @@
+run,modality,model,dino_loaded,accuracy,f1_macro,sensitivity,specificity,best_val_f1,tr_counts
+bal_eeg_dino,EEG,DINO,True,0.324,0.3173,0.3344,0.6722,0.3555,"[6117, 6694, 12991]"
+bal_eeg_vit,EEG,ViT,False,0.279,0.2486,0.3486,0.6755,0.2385,"[6117, 6694, 12991]"
+bal_ecg_dino,ECG,DINO,True,0.3496,0.3297,0.3352,0.6652,0.3831,"[6117, 6694, 12991]"
+bal_ecg_vit,ECG,ViT,False,0.2891,0.2656,0.3095,0.6586,0.2928,"[6117, 6694, 12991]"

@@ -1,0 +1,4 @@
+﻿Method,Accuracy,Macro-F1 [95% CI],Sensitivity,Cross-DINO ΔF1 [CI]
+"EEGNet-8,2 adaptation",35.59,"30.97 [27.37, 33.97]",33.61,"4.20 [0.43, 8.28]"
+Gaussian process EEG,40.34,"28.12 [23.62, 32.58]",32.99,"7.05 [0.87, 12.99]"
+Joint cross-DINO,35.35,"35.17 [31.02, 38.68]",36.26,"0.00 [0.00, 0.00]"

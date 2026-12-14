@@ -1,0 +1,7 @@
+﻿Method / source,Task / result,Evaluation distinction
+"RoboDINO-Bio, this study","3-class arousal, 35.35% accuracy","Trial unit, 5 fixed subject folds, 3 seeds"
+"EEG SVM, matched main control","3-class arousal, 41.06% accuracy","Identical labels, participants and spectral features"
+"Piho 2019, Table 4.12 [15]","3-class arousal, 71.95% accuracy",Pooled random 80/20 procedure differs from participant holdout
+EmoDLNet [16],"Binary arousal, 87.5% mean fold validation","1-second windows, binary target, distinct headline 89.4%"
+Brant-X [9],Binary EEG–ECG emotion tasks,"Different labels and model/data recipe, no local reproduction"
+"LaBraM / CBraMod [7,8]",EEG foundation-model context,No matched retraining in this experiment

@@ -1,0 +1,9 @@
+﻿Reference,Outcome,Difference,Paired 95% CI
+EEG DINO,Macro-F1,-0.31,"[-3.32, 2.42]"
+EEG DINO,Balanced accuracy,-0.56,"[-4.12, 2.64]"
+ECG DINO,Macro-F1,1.14,"[-1.71, 4.25]"
+ECG DINO,Balanced accuracy,1.71,"[-1.45, 5.30]"
+Joint supervised,Macro-F1,-1.85,"[-4.11, 0.47]"
+Joint supervised,Balanced accuracy,-1.69,"[-4.03, 0.79]"
+Joint DINO,Macro-F1,-1.01,"[-3.50, 1.38]"
+Joint DINO,Balanced accuracy,-1.02,"[-3.48, 1.51]"

@@ -1,0 +1,15 @@
+{
+  "new_unit_tests": 5,
+  "new_unit_tests_passed": true,
+  "real_DREAMER_training_completed": true,
+  "n_models": 2,
+  "n_test_windows": 9215,
+  "n_explained_classifier_examples": 6,
+  "numerical_IG_completeness": "all six examples converged; relative residual < 0.1%",
+  "measured_metrics_recomputed_from_saved_predictions": true,
+  "notebook_schema": "valid",
+  "original_encoder_checksum_matches": true,
+  "study_scope": "compact two-block CPU pilot; one seed and one fold",
+  "latest_repaired_study": "RoboDINO_Bio/results/research_grade_v2/repair_validation.json",
+  "historical_pilot_frozen_encoder_bug_disclosed": true
+}

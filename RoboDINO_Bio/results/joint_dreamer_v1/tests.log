@@ -1,0 +1,73 @@
+test_bootstrap_rejects_duplicate_trial_identity (test_code_audit.CodeAuditTests.test_bootstrap_rejects_duplicate_trial_identity) ... ok
+test_cmrs_rejects_duplicate_paired_observations (test_code_audit.CodeAuditTests.test_cmrs_rejects_duplicate_paired_observations) ... ok
+test_corruption_preserves_fractional_noise_and_rejects_missing_ids (test_code_audit.CodeAuditTests.test_corruption_preserves_fractional_noise_and_rejects_missing_ids) ... ok
+test_encoder_and_protocol_edits_are_rejected (test_code_audit.CodeAuditTests.test_encoder_and_protocol_edits_are_rejected) ... ok
+test_fractional_nonfinite_and_text_labels_are_rejected (test_code_audit.CodeAuditTests.test_fractional_nonfinite_and_text_labels_are_rejected) ... ok
+test_head_sanity_probe_preserves_global_rng (test_code_audit.CodeAuditTests.test_head_sanity_probe_preserves_global_rng) ... ok
+test_integrity_detects_same_size_edits_and_missing_files (test_code_audit.CodeAuditTests.test_integrity_detects_same_size_edits_and_missing_files) ... ok
+test_legacy_notebook_fallback_fails_before_any_file_io (test_code_audit.CodeAuditTests.test_legacy_notebook_fallback_fails_before_any_file_io) ... ok
+test_manifest_cannot_escape_its_directory (test_code_audit.CodeAuditTests.test_manifest_cannot_escape_its_directory) ... ok
+test_notebook_seed_does_not_depend_on_python_hash_seed (test_code_audit.CodeAuditTests.test_notebook_seed_does_not_depend_on_python_hash_seed) ... ok
+test_silent_signal_does_not_claim_infinite_snr_when_noise_is_present (test_code_audit.CodeAuditTests.test_silent_signal_does_not_claim_infinite_snr_when_noise_is_present) ... ok
+test_verify_only_checks_artifacts_without_loading_data (test_code_audit.CodeAuditTests.test_verify_only_checks_artifacts_without_loading_data) ... ok
+test_exports_are_from_actual_weights_and_model_stays_unchanged (test_explainability.ExplainabilityTests.test_exports_are_from_actual_weights_and_model_stays_unchanged) ... ok
+test_ig_exact_linear_model_and_unused_ecg (test_explainability.ExplainabilityTests.test_ig_exact_linear_model_and_unused_ecg) ... ok
+test_layout_preserves_channel_major_order (test_explainability.ExplainabilityTests.test_layout_preserves_channel_major_order) ... ok
+test_occlusion_uses_fixed_target_and_does_not_mutate_inputs (test_explainability.ExplainabilityTests.test_occlusion_uses_fixed_target_and_does_not_mutate_inputs) ... ok
+test_rollout_includes_residual_and_preserves_probability_rows (test_explainability.ExplainabilityTests.test_rollout_includes_residual_and_preserves_probability_rows) ... ok
+test_all_scenarios_are_paired (test_joint.JointStudyTests.test_all_scenarios_are_paired) ... ok
+test_calibration_and_metrics_match_original_scalar_methods (test_joint.JointStudyTests.test_calibration_and_metrics_match_original_scalar_methods) ... ok
+test_nested_budgets_exclude_held_out_subjects (test_joint.JointStudyTests.test_nested_budgets_exclude_held_out_subjects) ... ok
+test_paired_features_independent_across_participants (test_joint.JointStudyTests.test_paired_features_independent_across_participants) ... ok
+test_participant_resampling_yields_balanced_accuracy_and_signed_cmrs (test_joint.JointStudyTests.test_participant_resampling_yields_balanced_accuracy_and_signed_cmrs) ... ok
+test_quality_gate_can_ignore_the_corrupted_sensor (test_joint.JointStudyTests.test_quality_gate_can_ignore_the_corrupted_sensor) ... ok
+test_zero_weight_excludes_cross_loss_even_when_logged (test_joint.JointStudyTests.test_zero_weight_excludes_cross_loss_even_when_logged) ... ok
+test_canonical_order_preserves_prediction_identity (test_research_evaluation.EvaluationTests.test_canonical_order_preserves_prediction_identity) ... ok
+test_outer_test_cannot_run_before_training_completes (test_research_evaluation.EvaluationTests.test_outer_test_cannot_run_before_training_completes) ... ok
+test_paired_subject_delta_uses_the_same_participants_across_seeds (test_research_evaluation.EvaluationTests.test_paired_subject_delta_uses_the_same_participants_across_seeds) ... ok
+test_saved_outer_folds_cover_each_subject_once (test_research_evaluation.EvaluationTests.test_saved_outer_folds_cover_each_subject_once) ... ok
+test_double_class_reweighting_is_rejected (test_research_repair.RepairTests.test_double_class_reweighting_is_rejected) ... ok
+test_frozen_teacher_is_really_finetuned_and_loss_weights_are_train_only (test_research_repair.RepairTests.test_frozen_teacher_is_really_finetuned_and_loss_weights_are_train_only) ... Registered source, encoder, runtime and completion checks passed; 1 runs passed artifact verification.
+Building blocks defined.
+Building blocks defined.
+Building blocks defined.
+FT tmpouvqoh_j 1/2: validation macro-F1=0.1333, predicted classes=1
+FT tmpouvqoh_j 2/2: validation macro-F1=0.1333, predicted classes=1
+ok
+test_repeated_seeds_are_not_extra_independent_subjects (test_research_repair.RepairTests.test_repeated_seeds_are_not_extra_independent_subjects) ... ok
+test_trial_budget_is_even_and_label_independent (test_research_repair.RepairTests.test_trial_budget_is_even_and_label_independent) ... ok
+test_trial_ids_cannot_merge_different_subjects (test_research_repair.RepairTests.test_trial_ids_cannot_merge_different_subjects) ... ok
+test_benchmark_rejects_reordered_test_windows (test_robodino.BenchmarkTests.test_benchmark_rejects_reordered_test_windows) ... ok
+test_brier_ece_and_fixed_class_metrics (test_robodino.BenchmarkTests.test_brier_ece_and_fixed_class_metrics) ... ok
+test_cmrs_signed_clean_adjusted_integral (test_robodino.BenchmarkTests.test_cmrs_signed_clean_adjusted_integral) ... ok
+test_corruptions_are_paired_and_rms_controlled (test_robodino.BenchmarkTests.test_corruptions_are_paired_and_rms_controlled) ... ok
+test_distillation_gradients_and_teacher_ema (test_robodino.BenchmarkTests.test_distillation_gradients_and_teacher_ema) ... ok
+test_feature_baselines_handle_flat_signals (test_robodino.BenchmarkTests.test_feature_baselines_handle_flat_signals) ... ok
+test_full_protocol_synthetic_smoke (test_robodino.BenchmarkTests.test_full_protocol_synthetic_smoke)
+Exercise every training family, exports, calibration and CMRS together. ... Building blocks defined.
+Building blocks defined.
+SSL eeg cross_weight=0.0: 1/1, loss=6.1453
+SSL ecg cross_weight=0.0: 1/1, loss=6.1275
+SSL joint cross_weight=0.0: 1/1, loss=6.0714
+SSL joint cross_weight=1.0: 1/1, loss=12.5458
+FT eeg_scratch 1/1: validation macro-F1=0.1667, predicted classes=1
+FT eeg_dino 1/1: validation macro-F1=0.1667, predicted classes=1
+FT ecg_scratch 1/1: validation macro-F1=0.1667, predicted classes=1
+FT ecg_dino 1/1: validation macro-F1=0.1333, predicted classes=3
+FT joint_scratch 1/1: validation macro-F1=0.1667, predicted classes=1
+FT joint_dino 1/1: validation macro-F1=0.1667, predicted classes=1
+FT joint_cross_dino 1/1: validation macro-F1=0.1667, predicted classes=1
+ok
+test_nyquist_is_checked (test_robodino.BenchmarkTests.test_nyquist_is_checked) ... ok
+test_only_requested_modality_changes_and_batches_do_not_change_noise (test_robodino.BenchmarkTests.test_only_requested_modality_changes_and_batches_do_not_change_noise) ... ok
+test_subject_bootstrap_preserves_pairing (test_robodino.BenchmarkTests.test_subject_bootstrap_preserves_pairing) ... ok
+test_temperature_uses_clean_validation_and_reduces_nll (test_robodino.BenchmarkTests.test_temperature_uses_clean_validation_and_reduces_nll) ... ok
+test_trial_label_budgets_are_nested_and_grouped (test_robodino.BenchmarkTests.test_trial_label_budgets_are_nested_and_grouped) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 17.206s
+
+OK
+Benchmark complete: powerline50 / eeg
+Benchmark complete: powerline50 / ecg
+Saved fold=0, seed=42, labels=0.5 to C:\Users\niles\OneDrive\Desktop\kaggle\tmpo_o3pc2m\research_v1\arousal\seed42\fold0\labels0.5

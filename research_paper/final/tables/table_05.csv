@@ -1,0 +1,6 @@
+﻿Artifact,Construction,Interpretive boundary
+Motion,Three smooth oscillatory bursts plus a contact-like step,Approximate transient disturbance
+Electrode,Gaussian noise plus impulses on ceil(0.3C) channels,RMS normalized across all channels
+Powerline 50 Hz,50 Hz sinusoid with random channel phase,Injected after the low-pass filter
+Powerline 60 Hz,60 Hz sinusoid with random channel phase,Separate condition below Nyquist
+Baseline wander,Random-phase sinusoid at 0.1–0.5 Hz,Short-window synthetic drift

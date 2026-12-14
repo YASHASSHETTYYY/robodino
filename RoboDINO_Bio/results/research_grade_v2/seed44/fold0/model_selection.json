@@ -1,0 +1,59 @@
+{
+  "vit_scratch": {
+    "temperature": 2.9645773471006738,
+    "validation_macro_f1": 0.2644551798174986,
+    "validation_predicted_counts": [
+      6,
+      4,
+      62
+    ]
+  },
+  "dino_finetuned": {
+    "temperature": 0.3548575037390783,
+    "validation_macro_f1": 0.260454878943507,
+    "validation_predicted_counts": [
+      0,
+      8,
+      64
+    ]
+  },
+  "random_linear_probe": {
+    "C": 10.0,
+    "temperature": 20.08546159109172,
+    "validation_macro_f1": 0.32572991531829304,
+    "validation_predicted_counts": [
+      15,
+      28,
+      29
+    ]
+  },
+  "dino_linear_probe": {
+    "C": 10.0,
+    "temperature": 20.085463950711958,
+    "validation_macro_f1": 0.3372153108811637,
+    "validation_predicted_counts": [
+      15,
+      26,
+      31
+    ]
+  },
+  "spectral_logreg": {
+    "C": 10.0,
+    "temperature": 20.085443159609582,
+    "validation_macro_f1": 0.3452380952380952,
+    "validation_predicted_counts": [
+      7,
+      11,
+      54
+    ]
+  },
+  "majority": {
+    "class_index": 2,
+    "class_prior": [
+      0.28174603174603174,
+      0.25793650793650796,
+      0.4603174603174603
+    ],
+    "temperature": 1.0
+  }
+}

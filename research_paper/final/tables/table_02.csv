@@ -1,0 +1,7 @@
+﻿Component,EEG,ECG,Joint
+Input sequence,10 × 112,10 × 18,Both streams
+Embedding width,24,24,24
+Encoder blocks / heads,1 / 2,1 / 2,1 per stream / 2
+Feed-forward width,48,48,48 per stream
+Classifier parameters,"8,595","6,339","20,931"
+Prototype outputs,128,128,128 shared

@@ -1,0 +1,11 @@
+﻿.venv/
+.cache/
+__pycache__/
+tmpnrk9axez/
+*.mat
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy

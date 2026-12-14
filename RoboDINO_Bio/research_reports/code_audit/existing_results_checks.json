@@ -1,0 +1,24 @@
+{
+  "registered_sources_match_before_changes": {
+    "robodino_training.py": true,
+    "research_evaluation.py": true,
+    "run_research_grade.py": true,
+    "robodino_benchmark.py": true
+  },
+  "current_primary_metrics_independently_recomputed": [
+    "vit_scratch",
+    "dino_finetuned",
+    "dino_linear_probe",
+    "random_linear_probe",
+    "spectral_logreg",
+    "majority"
+  ],
+  "outer_test_subject_separation_passed": true,
+  "all_414_trial_labels_match_original_mat": true,
+  "raw_filter_reconstruction_max_errors": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scope": "Audit of existing v2 results; this does not establish absence of all bugs."
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "number": 1,
+    "title": "Katsigiannis S, Ramzan N. DREAMER. A Database for Emotion Recognition Through EEG and ECG Signals From Wireless Low-cost Off-the-Shelf Devices. IEEE Journal of Biomedical and Health Informatics 22(1), 98–107, 2018. DOI 10.1109/JBHI.2017.2688239.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28368836/"
+  },
+  {
+    "number": 2,
+    "title": "Vaswani A et al. Attention Is All You Need. NeurIPS, 2017.",
+    "url": "https://research.google/pubs/attention-is-all-you-need/"
+  },
+  {
+    "number": 3,
+    "title": "Dosovitskiy A et al. An Image Is Worth 16x16 Words. Transformers for Image Recognition at Scale. ICLR, 2021.",
+    "url": "https://arxiv.org/abs/2010.11929"
+  },
+  {
+    "number": 4,
+    "title": "Caron M et al. Emerging Properties in Self-Supervised Vision Transformers. ICCV, 2021.",
+    "url": "https://openaccess.thecvf.com/content/ICCV2021/papers/Caron_Emerging_Properties_in_Self-Supervised_Vision_Transformers_ICCV_2021_paper.pdf"
+  },
+  {
+    "number": 5,
+    "title": "Oquab M et al. DINOv2. Learning Robust Visual Features without Supervision. arXiv 2304.07193, 2023.",
+    "url": "https://arxiv.org/abs/2304.07193"
+  },
+  {
+    "number": 6,
+    "title": "Lawhern VJ et al. EEGNet. A compact convolutional neural network for EEG-based brain–computer interfaces. Journal of Neural Engineering, 2018.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29932424/"
+  },
+  {
+    "number": 7,
+    "title": "Jiang W-B, Zhao L-M, Lu B-L. Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI. ICLR, 2024.",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/47393e8594c82ce8fd83adc672cf9872-Abstract-Conference.html"
+  },
+  {
+    "number": 8,
+    "title": "Wang J et al. CBraMod. A Criss-Cross Brain Foundation Model for EEG Decoding. ICLR, 2025.",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/bbbd6d915cb90be21c1254a82d45cedd-Paper-Conference.pdf"
+  },
+  {
+    "number": 9,
+    "title": "Zhang D, Yuan Z, Chen J, Chen K, Yang Y. Brant-X. A Unified Physiological Signal Alignment Framework. KDD, 2024.",
+    "url": "https://yangy.org/works/brainnet/KDD24_BrantX.pdf"
+  },
+  {
+    "number": 10,
+    "title": "Baltrušaitis T, Ahuja C, Morency L-P. Multimodal Machine Learning. A Survey and Taxonomy. IEEE TPAMI, 2019.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29994351/"
+  },
+  {
+    "number": 11,
+    "title": "Hendrycks D, Dietterich T. Benchmarking Neural Network Robustness to Common Corruptions and Perturbations. ICLR, 2019.",
+    "url": "https://arxiv.org/abs/1903.12261"
+  },
+  {
+    "number": 12,
+    "title": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. ICML, 2017.",
+    "url": "https://proceedings.mlr.press/v70/guo17a.html"
+  },
+  {
+    "number": 13,
+    "title": "Brier GW. Verification of Forecasts Expressed in Terms of Probability. Monthly Weather Review, 1950.",
+    "url": "https://viterbi-web.usc.edu/~shaddin/teaching/cs699fa17/docs/Brier50.pdf"
+  },
+  {
+    "number": 14,
+    "title": "Jain S, Wallace BC. Attention is not Explanation. NAACL, 2019.",
+    "url": "https://aclanthology.org/N19-1357/"
+  },
+  {
+    "number": 15,
+    "title": "Piho L. Signal processing and machine learning methods with applications in EEG-based emotion recognition. PhD thesis, University of Warwick, 2019. Section 4.3 and Table 4.12.",
+    "url": "https://wrap.warwick.ac.uk/id/eprint/151076/1/WRAP_Theses_Piho_2019.pdf"
+  },
+  {
+    "number": 16,
+    "title": "EmoDLNet. End-to-End Multi-Scale Spatio-Temporal Deep Learning for EEG-Based Emotion Recognition in Affective Human-Computer Interaction. Cognitive Computation, 2026. DOI 10.1007/s12559-026-10585-8.",
+    "url": "https://link.springer.com/article/10.1007/s12559-026-10585-8"
+  },
+  {
+    "number": 17,
+    "title": "Simeoni O et al. DINOv3. arXiv 2508.10104, first posted 2025.",
+    "url": "https://arxiv.org/abs/2508.10104"
+  }
+]

@@ -1,0 +1,5 @@
+run,modality,model,accuracy,f1_macro,sensitivity,specificity,val_nll
+rem_eeg_dino,EEG,DINO,0.3572,0.2861,0.3018,0.648,1.143
+rem_eeg_vit,EEG,ViT,0.4367,0.2207,0.3318,0.6652,1.0713
+rem_ecg_dino,ECG,DINO,0.3906,0.2916,0.3182,0.6534,1.0456
+rem_ecg_vit,ECG,ViT,0.4191,0.263,0.3389,0.6645,1.042

@@ -1,0 +1,6 @@
+exp,bal_acc,ba_ci95_lo,ba_ci95_hi,macro_f1,f1_ci95_lo,f1_ci95_hi
+preds_fold0_abl_eeg_ecg_dino_moddrop.npz,0.2862,0.2456,0.3508,0.277,0.2164,0.3452
+preds_fold0_exp1_eeg_vit_scratch.npz,0.3334,0.3221,0.3395,0.2221,0.1958,0.2404
+preds_fold0_exp2_eeg_dino_teacher.npz,0.3378,0.2978,0.4075,0.3159,0.2589,0.378
+preds_fold0_exp3_eeg_ecg_vit_scratch.npz,0.3167,0.2886,0.3527,0.2584,0.1945,0.3012
+preds_fold0_exp4_eeg_ecg_dino_teach.npz,0.3567,0.2914,0.4153,0.3424,0.2596,0.4146

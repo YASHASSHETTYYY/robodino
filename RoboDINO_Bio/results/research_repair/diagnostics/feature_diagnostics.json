@@ -1,0 +1,30 @@
+{
+  "random": {
+    "mean_feature_std": 0.10822978615760803,
+    "effective_rank": 4.637687683105469,
+    "train_window_counts": [
+      5283,
+      8055,
+      12464
+    ],
+    "train_trial_counts": {
+      "0": 63,
+      "1": 79,
+      "2": 110
+    }
+  },
+  "dino": {
+    "mean_feature_std": 0.2173287570476532,
+    "effective_rank": 4.653098106384277,
+    "train_window_counts": [
+      5283,
+      8055,
+      12464
+    ],
+    "train_trial_counts": {
+      "0": 63,
+      "1": 79,
+      "2": 110
+    }
+  }
+}

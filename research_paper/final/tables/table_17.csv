@@ -1,0 +1,15 @@
+﻿File,Purpose
+protocol.json / trained.json,"Design, source identity and training completion"
+analysis/clean.csv,All main clean means and intervals
+analysis/classwise.csv,"Class-wise precision, recall, F1 and confusion counts"
+analysis/curves.csv / all_metrics.csv,Artifact/severity curves and per-seed metrics
+analysis/robustness.csv / primary.json,Primary and secondary robustness estimates
+analysis/paired_clean.csv,Paired clean model contrasts
+analysis/reliability_bins.npz,Reliability counts and confidence sums
+analysis/attention.npz / attention.csv,Joint attention and fixed-target removal
+analysis/checks.json / training_checks.csv,Independent audits and selected checkpoint updates
+analysis/label_budgets.csv,Realized label fractions
+exploratory_fusion/summary.csv,Post-primary gating results
+matched_references/summary.csv,Supplementary EEGNet and GP results
+predictions/,Sealed logits and trial identities
+tests.log / environment.txt,Final prior test run and training environment

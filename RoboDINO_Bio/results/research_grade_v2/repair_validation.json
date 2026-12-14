@@ -1,0 +1,13 @@
+{
+  "functional_tests_passed": 26,
+  "completed_seed_fold_runs": 15,
+  "encoder_audits_passed": 30,
+  "all_selected_encoders_changed": true,
+  "n_unique_subjects": 23,
+  "n_unique_trials": 414,
+  "mean_confusion_support_matches_unique_trials": true,
+  "dino_collapsed_outer_runs": 2,
+  "external_validation_completed": false,
+  "research_utility_established": false,
+  "notebook_embedded_training_regression_passed": true
+}

@@ -1,0 +1,61 @@
+{
+  "window_s": 4.0,
+  "stride_s": 2.0,
+  "eeg": {
+    "fs": 128.0,
+    "bandpass_hz": [
+      0.5,
+      45.0
+    ],
+    "butter_N": 4,
+    "notch_hz": 50.0,
+    "notch_q": 30.0
+  },
+  "ecg": {
+    "fs": 256.0,
+    "bandpass_hz": [
+      0.5,
+      40.0
+    ],
+    "butter_N": 2,
+    "notch_hz": 50.0,
+    "notch_q": 30.0,
+    "qrs_band_hz": [
+      5.0,
+      15.0
+    ],
+    "refractory_s": 0.25,
+    "min_hr": 40,
+    "max_hr": 180
+  },
+  "eeg_artifact_k_sigma": 8.0,
+  "eeg_artifact_min_frac": 0.01,
+  "drop_artifact_windows": false,
+  "normalization": "train_global",
+  "n_folds": 5,
+  "LE": 512,
+  "LC": 1024,
+  "class_names": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "target": "arousal",
+  "eeg_electrodes": [
+    "AF3",
+    "F7",
+    "F3",
+    "FC5",
+    "T7",
+    "P7",
+    "O1",
+    "O2",
+    "P8",
+    "T8",
+    "FC6",
+    "F4",
+    "F8",
+    "AF4"
+  ],
+  "note": "zero-phase filtering; stats fitted on train subjects only"
+}

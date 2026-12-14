@@ -1,0 +1,4 @@
+﻿True class,Support,Precision,Recall,F1,Specificity
+low,114,32.09,41.23,35.93,66.78
+mid,119,29.22,36.97,32.63,63.84
+high,181,47.45,30.57,36.96,73.68

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "files": {
+    "layout.json": {
+      "sha256": "a5c6d1090d592d4aa2a6fb7484cc42537e06306abdb8e2447bbb66476a6755fa",
+      "bytes": 13793
+    },
+    "seed42_fold0.npz": {
+      "sha256": "9e1b0e675d69951a4dc55e9473ea3ac728aa3fb63878a0391d48da6eb66de0d8",
+      "bytes": 7521377
+    },
+    "seed42_fold1.npz": {
+      "sha256": "79dd9eadf1f40c1965af31e7eaabfeabd95752a37a75e8420b95646825b1d65d",
+      "bytes": 6017168
+    },
+    "seed42_fold2.npz": {
+      "sha256": "da77b83f716e2036a91f08d38e4662472f455e219137c20e4beeac91b6582ee8",
+      "bytes": 7552021
+    },
+    "seed42_fold3.npz": {
+      "sha256": "85d29554f770565c9254c4c67dbc8da1dc6b0f5056c6ca4b0a867114b0056150",
+      "bytes": 7398253
+    },
+    "seed42_fold4.npz": {
+      "sha256": "0681106fd0548ea1507a5c221af0f0d4a2c2ef03dcaeec4679a6720d6df95407",
+      "bytes": 5899404
+    },
+    "seed43_fold0.npz": {
+      "sha256": "6d47431d26a682dc98e78524f510b34c18f74122cff1737aad3eedbe486edc31",
+      "bytes": 7535320
+    },
+    "seed43_fold1.npz": {
+      "sha256": "7a35c1337efbf7d11c7d75766363acd890f5d9cd53cc111b39aea142c8500a8e",
+      "bytes": 5911579
+    },
+    "seed43_fold2.npz": {
+      "sha256": "1d34982c966a1a14cc6a008d06bf06dadb02b04dc2e63ecd6c6d7adb38e15fed",
+      "bytes": 7697647
+    },
+    "seed43_fold3.npz": {
+      "sha256": "060173ca046ce330ce288dec1be36dd6e683b9cfcf627a91a6da3489e236ee62",
+      "bytes": 7374834
+    },
+    "seed43_fold4.npz": {
+      "sha256": "00ae093c77ab85682afa698d226f0bbdeed7f50e96e969c4a2de3f2f66cb0220",
+      "bytes": 5999690
+    },
+    "seed44_fold0.npz": {
+      "sha256": "7802f6cbed88992b8bafc1ce4fd2af609f1232c7f238249ea70a3eeb90d30f01",
+      "bytes": 7566336
+    },
+    "seed44_fold1.npz": {
+      "sha256": "ae2aaf8f366da8051d19932498173f98692f5ae6ded7dc5b071bc984c0f95663",
+      "bytes": 6016686
+    },
+    "seed44_fold2.npz": {
+      "sha256": "54c280a78628833a9c5f15255a971f1717ae0ae620412861e4e8ccd3936909d7",
+      "bytes": 7547487
+    },
+    "seed44_fold3.npz": {
+      "sha256": "b4b7951ffa390759e65cf843fa9412dfab2ed504f6610e6a912fc5e93397789e",
+      "bytes": 7442498
+    },
+    "seed44_fold4.npz": {
+      "sha256": "3b5a0c58b62ac6ff792597ca2cecfe38976e7445887a48f35b3272f68e8cef80",
+      "bytes": 5961930
+    }
+  }
+}

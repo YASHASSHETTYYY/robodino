@@ -1,0 +1,13 @@
+{
+  "synthetic_data_only": true,
+  "folds": [
+    0
+  ],
+  "seeds": [
+    42
+  ],
+  "ssl_epochs": 1,
+  "supervised_epochs": 1,
+  "source_and_artifact_verification": "passed",
+  "new_empirical_research_results": false
+}

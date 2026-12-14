@@ -1,0 +1,8 @@
+{
+  "checkpoint": "exp4_eeg_ecg_dino_teach",
+  "n_windows_explained": 64,
+  "eeg_cls_attn_mean": 0.008522167801856995,
+  "ecg_cls_attn_mean": 0.061076171696186066,
+  "cross_eeg_to_ecg_attn_mean": 0.0625,
+  "cross_ecg_to_eeg_attn_mean": 0.008928571827709675
+}

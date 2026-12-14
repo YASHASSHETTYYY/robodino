@@ -1,0 +1,17 @@
+{
+  "pages": 31,
+  "words": 11099,
+  "tables": 20,
+  "figures": 6,
+  "equations": 18,
+  "references": 17,
+  "appendix_numeric_cells_checked": 340,
+  "pdf_images": 24,
+  "text_and_numbering": "passed",
+  "page_bounds": "passed",
+  "input_hashes": "passed",
+  "existing_experiment_manifest": "passed",
+  "new_model_training": false,
+  "prior_model_tests": 45,
+  "document_only_validation": true
+}

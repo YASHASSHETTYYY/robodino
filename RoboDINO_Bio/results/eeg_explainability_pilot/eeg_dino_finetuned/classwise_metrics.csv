@@ -1,0 +1,4 @@
+class,support,correct,predicted_count,class_accuracy_pct,precision_pct,recall_pct,f1_pct,specificity_pct
+low,2433,0,0,0.0,0.0,0.0,0.0,100.0
+mid,2487,0,0,0.0,0.0,0.0,0.0,100.0
+high,4295,4295,9215,100.0,46.60879001627781,100.0,63.582531458179126,0.0

@@ -1,0 +1,7 @@
+{
+  "historical_teacher_tensor_count": 36,
+  "historical_backbone_tensors_exactly_unchanged": 36,
+  "historical_backbone_update_l2": 0.0,
+  "corrected_seed42_fold0_backbone_update_l2": 1.4341506530780463,
+  "outer_test_data_used_for_this_audit": false
+}

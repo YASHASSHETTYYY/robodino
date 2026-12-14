@@ -1,0 +1,11 @@
+﻿Check,Verified count / outcome
+Raw MATLAB trial labels,414
+Completed seed/fold runs,15
+Selected neural encoder-update checks,420
+Validation calibration fits,960
+Main metric rows,36924
+Independently recomputed metric rows,1428
+Train/test subject overlap,0
+Software regression/integration suite,45 passed
+Reproduced clean joint predictions,"1,242 records, 414 trials repeated across 3 seeds"
+External validation,Not completed

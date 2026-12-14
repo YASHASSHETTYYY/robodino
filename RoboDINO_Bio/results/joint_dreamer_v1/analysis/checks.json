@@ -1,0 +1,12 @@
+{
+  "raw_labels_verified": 414,
+  "fold_seed_runs": 15,
+  "neural_update_checks": 420,
+  "metric_rows": 36924,
+  "independently_recomputed_rows": 1428,
+  "verified_cmrs": -0.27832240991988166,
+  "paired_unaffected_streams": true,
+  "temperatures_verified": 960,
+  "subject_overlap": 0,
+  "external_validation": false
+}

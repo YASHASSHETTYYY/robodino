@@ -1,0 +1,23 @@
+{
+  "true_class": 2,
+  "predicted_class": 1,
+  "subject": 1,
+  "sample_id": 1941,
+  "raw_probabilities": [
+    0.2583093047142029,
+    0.41518571972846985,
+    0.32650503516197205
+  ],
+  "attribution_target": "fixed predicted class logit",
+  "occlusion_target": "fixed predicted class raw probability",
+  "attention_is_class_specific": false,
+  "biological_causality_established": false,
+  "logit_difference": -0.4806298017501831,
+  "completeness_residual": -0.00025260448455810547,
+  "relative_abs_residual": 0.0005255697496040865,
+  "steps": 64,
+  "quadrature": "Gauss-Legendre",
+  "completeness_tolerance": 0.004816298017501831,
+  "integration_converged": true,
+  "randomized_head_mean_abs_ig_change": 0.001580231124535203
+}

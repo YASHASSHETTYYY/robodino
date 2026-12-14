@@ -1,0 +1,11 @@
+{
+  "unit_tests": 12,
+  "unit_test_status": "passed",
+  "synthetic_full_protocol_variants": 16,
+  "notebook_schema": "valid",
+  "embedded_implementation": "executed successfully",
+  "dreamer_full_training": "not run",
+  "note": "Synthetic smoke validation is not a DREAMER performance result.",
+  "latest_repaired_study": "RoboDINO_Bio/results/research_grade_v2/repair_validation.json",
+  "historical_pilot_frozen_encoder_bug_disclosed": true
+}

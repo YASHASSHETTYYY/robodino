@@ -1,0 +1,53 @@
+{
+  "dataset_sha256": "35eed939e6f206a0938b13ba063178e2795ef1739b9cac8e5704a968393f3463",
+  "source_sha256": {
+    "joint_data.py": "58ff254f82890fef3814f4e3b13d4867f707f30b9e3766f26f2436a61b1584eb",
+    "robodino_benchmark.py": "e0d389a713244d1d9b6facb9b3f279c9ce2900d62f104dc56429e99361ac8c26"
+  },
+  "signals": [
+    "eeg",
+    "ecg"
+  ],
+  "rates": [
+    128,
+    256
+  ],
+  "bands": [
+    [
+      0.5,
+      4,
+      8,
+      13,
+      20,
+      30,
+      45,
+      63
+    ],
+    [
+      0.5,
+      2,
+      5,
+      10,
+      20,
+      40,
+      63
+    ]
+  ],
+  "windows": 10,
+  "window_seconds": 6,
+  "severity": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "repeats": 3,
+  "artifacts": [
+    "motion",
+    "electrode",
+    "powerline50",
+    "powerline60",
+    "baseline_wander"
+  ]
+}

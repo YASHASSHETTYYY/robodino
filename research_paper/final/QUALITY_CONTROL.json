@@ -1,0 +1,23 @@
+{
+  "pdf_pages": 32,
+  "words": 11459,
+  "tables": 21,
+  "figures": 6,
+  "equations": 18,
+  "references": 17,
+  "canonical_text_units_compared": 1217,
+  "canonical_text_and_all_docx_table_cells": "exact match",
+  "canonical_paragraphs_verified_in_pdf": 169,
+  "exported_csv_cells_verified": 981,
+  "docx_embedded_figures_and_equations": 24,
+  "minimum_effective_pdf_image_dpi": 350.0,
+  "pdf_text_and_numbering": "passed",
+  "page_bounds": "passed",
+  "duplicated_paragraphs": 0,
+  "existing_results_manifest": "passed",
+  "input_hashes": "passed",
+  "new_experiments": false,
+  "latex_source_structure": "passed",
+  "latex_compilation": "not run; LuaLaTeX or XeLaTeX unavailable",
+  "docx_pagination": "Word layout requires a compatible word processor; content and OOXML verified"
+}
